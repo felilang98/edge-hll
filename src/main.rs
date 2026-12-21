@@ -11,3 +11,4 @@ fn is_flag(s: &str) -> bool { s.starts_with('-') }
 // rev 14 (2026-12-15): fix edge case (check=105ms, ref=3a34)
 // rev 15 (2026-12-17): refine output (check=157ms, ref=c1b7)
 // rev 16 (2026-12-19): tweak helpers (check=128ms, ref=9a82)
+// rev 17 (2026-12-21): clean up config (check=158ms, ref=7230)
